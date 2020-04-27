@@ -25,3 +25,19 @@
         }
       })();
     </script>
+
+
+
+<script>
+(function () {
+  var classPlus = '';
+  var ua = navigator.userAgent.toLowerCase();
+  var iOS = /(iphone|ipad|ipod|ios)/i.test(ua);
+  var iPhoneX = /iphone/gi.test(ua) && (screen.height / screen.width >= 2);
+
+  classPlus += iOS ? 'ios' : 'android';
+  classPlus += iPhoneX ? ' iPhoneX' : '';
+  document.documentElement.className = classPlus;
+
+})();
+</script>
